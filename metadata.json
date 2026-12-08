@@ -1,0 +1,8 @@
+{
+  "name": "Local Offer Pop",
+  "description": "A high-octane local discovery platform with persistent mock database and Gemini-powered offer generation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
